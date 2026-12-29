@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lakshan</title>
+<!-- The opening page is the landing. Only links to a 3D view stay here. -->
+<script>if(!/^#\/(body|million|compare|trials)(\/|$)/.test(location.hash))location.replace('../')</script><link rel="stylesheet" href="../app/style.css"></head><body>
+<header><div class="pill grow"><a id="logo" href="../#data">Lakshan</a><nav id="views" aria-label="Main"></nav></div><div class="pill"><a href="../#data">Flat charts</a><button id="about">About the data</button></div></header>
+<nav id="meds" aria-labelledby="mh"><h2 id="mh">Medicines</h2></nav>
+<main id="stage"><canvas id="c" aria-label="Interactive 3D view. The same numbers are in the table under About the data."></canvas><svg id="lines" aria-hidden="true"></svg><div id="labels"></div><p id="cap"></p><div id="ang" role="group" aria-label="Angle"></div><div id="legend"></div><p id="load">Loading anatomy</p></main>
+<aside id="panel"><div id="read" aria-live="polite"></div><div id="choose"></div><p id="lh"></p><div id="list"></div></aside>
+<div id="tip"></div>
+<dialog id="dlg"><button id="shut">Close</button><h2>About the data</h2>
+<div class="cols">
+<p>Rates come from results posted on <a href="https://clinicaltrials.gov">ClinicalTrials.gov</a>, downloaded 29 December 2026: randomised, blinded trials with a matching placebo group. People are only compared within the same trial.</p>
+<p>Solid means the difference is clear. Faint means the 95% range includes no difference. Blank means nobody posted it. With this many comparisons, some differences will be chance.</p>
+<p>Many trials only post side effects above a cut-off, often 5%, so rare ones are missing. Doses are combined.</p>
+<p>Azithromycin groups were paired by hand. Healthy children, newborns and women in labour are not in its average. One COVID trial with a single 1.2 g dose drives much of its stomach signal: without it, <span id="sens"></span></p>
+<p>Heart deaths: <a href="https://doi.org/10.1056/nejmoa1003833">US prescription records</a> (47 extra per million courses against amoxicillin, 245 in the highest-risk tenth) and <a href="https://doi.org/10.1056/nejmoa1300799">Danish records</a> for ages 18 to 64 (none found against penicillin V, range 9 fewer to 11 more). The US label says such studies can neither prove nor rule out a causal link.</p>
+<p>Hearing: 25% against 20% in <a href="https://doi.org/10.1056/nejmoa1104623">a one-year COPD trial</a>. Child deaths: <a href="https://doi.org/10.1056/nejmoa1715474">Malawi, Niger and Tanzania</a> and <a href="https://doi.org/10.1056/nejmoa2312093">Niger</a>, where villages got a dose twice a year. Both papers raise antibiotic resistance as a concern.</p>
+<p>Blocked stomach outlet in babies: 11 of 26,543 against 4 of 26,651 across <a href="https://clinicaltrials.gov/study/NCT03871491?tab=results">three</a> <a href="https://clinicaltrials.gov/study/NCT01235546?tab=results">posted</a> <a href="https://clinicaltrials.gov/study/NCT03682653?tab=results">trials</a>. The range includes no difference.</p>
+<p>The <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b631aa1-2d46-40bc-a614-d698301ea4f9">US azithromycin label</a> also warns of heart rhythm changes, severe allergic and skin reactions, liver injury, <i>C. difficile</i> diarrhea and worse myasthenia gravis.</p>
+<p>Azithromycin is the most used antibiotic in India by <a href="https://doi.org/10.1016/j.lansea.2022.100025">private sales</a> (12.6% of doses, 2019). Worldwide, amoxicillin leads.</p>
+<p>The light on the body marks the area a side effect is felt in. It does not show how the medicine works or where damage occurs. The bowel is not modelled.</p>
+<p>Anatomy: BodyParts3D, © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, adapted. Lungs: Z-Anatomy, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, adapted. <a href="../app/ATTRIBUTION.md">Full credits</a>. One adult male reference body.</p>
+<p>A research view, not medical advice. Nobody should start, stop or change a medicine because of it.</p></div>
+<h2 id="tabh"></h2><div id="tab"></div></dialog>
+<script type="module" src="../app/app.js"></script></body></html>
